@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Pasada Bazar · Bolsas, carteras y ropa de marca</title>
+  <meta name="description" content="Bolsas Kate Spade y Steve Madden, carteras y ropa nueva, seminueva y de segunda. Piezas revisadas una por una. Entregas en Zumpango y Hueypoxtla.">
+  <link rel="icon" href="img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="container header__bar">
+      <a href="#inicio" class="brand">
+        <img src="img/logo.jpg" alt="Logo de La Pasada Bazar" class="brand__logo">
+        <span class="brand__name">La Pasada <em>Bazar</em></span>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#calidad">Segunda oportunidad</a>
+        <a href="#comprar">Cómo comprar</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a class="btn btn--accent header__cta js-wa" href="#">Pedir por WhatsApp</a>
+
+      <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+
+    <nav id="menu-movil" class="mnav" aria-label="Menú" hidden>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#calidad">Segunda oportunidad</a>
+      <a href="#comprar">Cómo comprar</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn--accent js-wa" href="#">Pedir por WhatsApp</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">NUEVA · SEMINUEVA · DE SEGUNDA</p>
+          <h1 class="hero__title">Piezas de marca con una <em>segunda</em> oportunidad</h1>
+          <p class="hero__lead">Bolsas Kate Spade y Steve Madden, carteras y ropa revisadas una por una. Todo funciona, sin descarapelar y con cierres al 100%.</p>
+          <div class="hero__actions">
+            <a href="#catalogo" class="btn btn--dark">Ver catálogo</a>
+            <a href="#" class="btn btn--outline js-wa">Pedir por WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="hero__gallery">
+          <img src="img/mochila-rosa.jpg" alt="Mochila Kate Spade rosa" class="hero__img hero__img--tall">
+          <div class="hero__stack">
+            <img src="img/bolsa-floral.jpg" alt="Bolsa Kate Spade floral con cadena" class="hero__img">
+            <img src="img/bolso-hueso.jpg" alt="Bolso Steve Madden color hueso" class="hero__img">
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__facts">
+        <div class="container facts">
+          <div><strong>Entregas</strong><span>Zumpango y Hueypoxtla</span></div>
+          <div><strong>Piezas revisadas</strong><span>todo funciona al 100%</span></div>
+          <div><strong>Marcas originales</strong><span>Kate Spade, Steve Madden y más</span></div>
+          <div><strong>Atención por WhatsApp</strong><span>aparta en un minuto</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section id="catalogo" class="container section">
+      <p class="eyebrow">CATÁLOGO</p>
+      <h2 class="section__title">Disponibles <em>ahora</em></h2>
+
+      <div class="chips" role="group" aria-label="Filtrar por categoría"></div>
+      <div class="grid-products"></div>
+    </section>
+
+    <!-- SEGUNDA OPORTUNIDAD -->
+    <section id="calidad" class="quality">
+      <div class="container quality__grid">
+        <div class="quality__text">
+          <p class="eyebrow eyebrow--light">SEGUNDA OPORTUNIDAD</p>
+          <h2 class="section__title section__title--light">Como nuevas, a <em>mejor precio</em></h2>
+          <p>Cada pieza se revisa antes de publicarse para que compres con confianza.</p>
+        </div>
+        <div class="quality__cards">
+          <div class="qcard"><h3>Todo funciona</h3><p>Cierres, broches y correas al 100%.</p></div>
+          <div class="qcard"><h3>Sin descarapelar</h3><p>Piel y acabados en buen estado.</p></div>
+          <div class="qcard"><h3>Fotos reales</h3><p>Lo que ves es lo que recibes.</p></div>
+          <div class="qcard"><h3>Nueva y seminueva</h3><p>También piezas con etiqueta.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO COMPRAR -->
+    <section id="comprar" class="container section">
+      <p class="eyebrow">CÓMO COMPRAR</p>
+      <h2 class="section__title">Apártala en tres <em>pasos</em></h2>
+
+      <div class="steps">
+        <div class="step"><div class="step__n">1</div><h3>Elige tu pieza</h3><p>Toca "La quiero" en la que te guste.</p></div>
+        <div class="step"><div class="step__n">2</div><h3>Escríbenos por WhatsApp</h3><p>Te confirmamos disponibilidad y la apartamos.</p></div>
+        <div class="step"><div class="step__n">3</div><h3>Te la entregamos</h3><p>Entregas en Zumpango y Hueypoxtla.</p></div>
+      </div>
+
+      <div class="notice">
+        <span><strong>Pago:</strong> [FORMAS DE PAGO]</span>
+        <span><strong>Importante:</strong> no hay cambios ni devoluciones; revisa bien fotos y medidas antes de apartar.</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACTO -->
+  <footer id="contacto" class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/logo.jpg" alt="Logo de La Pasada Bazar">
+        <div>
+          <div class="footer__name">La Pasada <em>Bazar</em></div>
+          <div class="footer__tag">Ropa nueva, seminueva y de segunda</div>
+        </div>
+      </div>
+      <div class="footer__links">
+        <a href="#" class="js-wa js-wa-label">WhatsApp</a>
+        <a href="https://instagram.com/bazar_lapasada" target="_blank" rel="noopener">Instagram: @bazar_lapasada</a>
+        <span>Entregas en Zumpango y Hueypoxtla</span>
+      </div>
+      <a href="#" class="btn btn--accent js-wa">Pedir por WhatsApp</a>
+    </div>
+    <div class="footer__credit">Página hecha por <a href="https://orionwebmx.com" target="_blank" rel="noopener">Orion Studio</a></div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="#" class="wa-float js-wa" aria-label="Pedir por WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
